@@ -14,6 +14,16 @@ _This document is automatically generated weekly._
 
 - [AnimationTimeline.duration](https://developer.mozilla.org/docs/Web/API/AnimationTimeline/duration) (Chrome 115, Firefox 159, Safari 26)
 
+### CloseWatcher
+
+- [CloseWatcher](https://developer.mozilla.org/docs/Web/API/CloseWatcher) (Chrome 126, Firefox 149, Safari 27.3)
+- [<code>cancel</code> event](https://developer.mozilla.org/docs/Web/API/CloseWatcher/cancel_event) (Chrome 126, Firefox 149, Safari 27.3)
+- [CloseWatcher.close](https://developer.mozilla.org/docs/Web/API/CloseWatcher/close) (Chrome 126, Firefox 149, Safari 27.3)
+- [<code>close</code> event](https://developer.mozilla.org/docs/Web/API/CloseWatcher/close_event) (Chrome 126, Firefox 149, Safari 27.3)
+- [<code>CloseWatcher()</code> constructor](https://developer.mozilla.org/docs/Web/API/CloseWatcher/CloseWatcher) (Chrome 126, Firefox 149, Safari 27.3)
+- [CloseWatcher.destroy](https://developer.mozilla.org/docs/Web/API/CloseWatcher/destroy) (Chrome 126, Firefox 149, Safari 27.3)
+- [CloseWatcher.requestClose](https://developer.mozilla.org/docs/Web/API/CloseWatcher/requestClose) (Chrome 126, Firefox 149, Safari 27.3)
+
 ### CookieStore
 
 - <code>maxAge</code> option (Chrome 145, Firefox 148, Safari 27)
@@ -37,6 +47,10 @@ _This document is automatically generated weekly._
 - [CSPViolationReportBody.sourceFile](https://developer.mozilla.org/docs/Web/API/CSPViolationReport/sourceFile) (Chrome 74, Firefox 149, Safari 18.4)
 - [CSPViolationReportBody.statusCode](https://developer.mozilla.org/docs/Web/API/CSPViolationReport/statusCode) (Chrome 74, Firefox 149, Safari 18.4)
 - CSPViolationReportBody.toJSON (Chrome 80, Firefox 149, Safari 18.4)
+
+### CSSContainerRule
+
+- [CSSContainerRule.conditions](https://developer.mozilla.org/docs/Web/API/CSSContainerRule/conditions) (Chrome 150, Firefox 151, Safari 27.3)
 
 ### CSSPositionTryDescriptors
 
@@ -128,8 +142,8 @@ _This document is automatically generated weekly._
 
 ### EXT_polygon_offset_clamp
 
-- EXT_polygon_offset_clamp (Chrome 122, Firefox 158, Safari 17.4)
-- EXT_polygon_offset_clamp.polygonOffsetClampEXT (Chrome 122, Firefox 158, Safari 17.4)
+- [EXT_polygon_offset_clamp](https://developer.mozilla.org/docs/Web/API/EXT_polygon_offset_clamp) (Chrome 122, Firefox 158, Safari 17.4)
+- [EXT_polygon_offset_clamp.polygonOffsetClampEXT](https://developer.mozilla.org/docs/Web/API/EXT_polygon_offset_clamp/polygonOffsetClampEXT) (Chrome 122, Firefox 158, Safari 17.4)
 
 ### EXT_texture_mirror_clamp_to_edge
 
@@ -138,6 +152,17 @@ _This document is automatically generated weekly._
 ### EXT_texture_norm16
 
 - [EXT_texture_norm16](https://developer.mozilla.org/docs/Web/API/EXT_texture_norm16) (Chrome 87, Firefox 159, Safari 16)
+
+### HighlightRegistry
+
+- [HighlightRegistry.highlightsFromPoint](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/highlightsFromPoint) (Chrome 140, Firefox 150, Safari 27.3)
+
+### IDBRecord
+
+- [IDBRecord](https://developer.mozilla.org/docs/Web/API/IDBRecord) (Chrome 141, Firefox 153, Safari 27.3)
+- IDBRecord.key (Chrome 141, Firefox 153, Safari 27.3)
+- IDBRecord.primaryKey (Chrome 141, Firefox 153, Safari 27.3)
+- IDBRecord.value (Chrome 141, Firefox 153, Safari 27.3)
 
 ### LargestContentfulPaint
 
@@ -223,12 +248,20 @@ _This document is automatically generated weekly._
 - [NavigationHistoryEntry.sameDocument](https://developer.mozilla.org/docs/Web/API/NavigationHistoryEntry/sameDocument) (Chrome 102, Firefox 147, Safari 26.2)
 - [NavigationHistoryEntry.url](https://developer.mozilla.org/docs/Web/API/NavigationHistoryEntry/url) (Chrome 102, Firefox 147, Safari 26.2)
 
+### NavigationPrecommitController
+
+- [NavigationPrecommitController](https://developer.mozilla.org/docs/Web/API/NavigationPrecommitController) (Chrome 141, Firefox 147, Safari 27.3)
+- [NavigationPrecommitController.addHandler](https://developer.mozilla.org/docs/Web/API/NavigationPrecommitController/addHandler) (Chrome 146, Firefox 148, Safari 27.3)
+- [NavigationPrecommitController.redirect](https://developer.mozilla.org/docs/Web/API/NavigationPrecommitController/redirect) (Chrome 141, Firefox 147, Safari 27.3)
+
 ### NavigationTransition
 
 - [NavigationTransition](https://developer.mozilla.org/docs/Web/API/NavigationTransition) (Chrome 102, Firefox 147, Safari 26.2)
+- [NavigationTransition.committed](https://developer.mozilla.org/docs/Web/API/NavigationTransition/committed) (Chrome 141, Firefox 147, Safari 27.3)
 - [NavigationTransition.finished](https://developer.mozilla.org/docs/Web/API/NavigationTransition/finished) (Chrome 102, Firefox 147, Safari 26.2)
 - [NavigationTransition.from](https://developer.mozilla.org/docs/Web/API/NavigationTransition/from) (Chrome 102, Firefox 147, Safari 26.2)
 - [NavigationTransition.navigationType](https://developer.mozilla.org/docs/Web/API/NavigationTransition/navigationType) (Chrome 102, Firefox 147, Safari 26.2)
+- [NavigationTransition.to](https://developer.mozilla.org/docs/Web/API/NavigationTransition/to) (Chrome 145, Firefox 161, Safari 27.3)
 
 ### PerformanceResourceTiming
 
@@ -479,6 +512,8 @@ _This document is automatically generated weekly._
 ### WebTransport
 
 - [WebTransport](https://developer.mozilla.org/docs/Web/API/WebTransport) (Chrome 97, Firefox 114, Safari 26.4)
+- WebTransport.anticipatedConcurrentIncomingBidirectionalStreams (Chrome 158, Firefox 161, Safari 26.4)
+- WebTransport.anticipatedConcurrentIncomingUnidirectionalStreams (Chrome 158, Firefox 161, Safari 26.4)
 - BYOB reader support (Chrome 109, Firefox 114, Safari 26.4)
 - [WebTransport.close](https://developer.mozilla.org/docs/Web/API/WebTransport/close) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransport.closed](https://developer.mozilla.org/docs/Web/API/WebTransport/closed) (Chrome 97, Firefox 114, Safari 26.4)
@@ -492,6 +527,7 @@ _This document is automatically generated weekly._
 - [WebTransport.protocol](https://developer.mozilla.org/docs/Web/API/WebTransport/protocol) (Chrome 143, Firefox 155, Safari 26.4)
 - [WebTransport.ready](https://developer.mozilla.org/docs/Web/API/WebTransport/ready) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransport.reliability](https://developer.mozilla.org/docs/Web/API/WebTransport/reliability) (Chrome 157, Firefox 114, Safari 26.4)
+- WebTransport.responseHeaders (Chrome 157, Firefox 160, Safari 27.3)
 - [<code>supportsReliableOnly</code> static property](https://developer.mozilla.org/docs/Web/API/WebTransport/supportsReliableOnly_static) (Chrome 157, Firefox 158, Safari 26.4)
 - [<code>WebTransport()</code> constructor](https://developer.mozilla.org/docs/Web/API/WebTransport/WebTransport) (Chrome 97, Firefox 114, Safari 26.4)
 - <code>options.protocols</code> parameter (Chrome 143, Firefox 155, Safari 26.4)
@@ -506,11 +542,14 @@ _This document is automatically generated weekly._
 ### WebTransportDatagramDuplexStream
 
 - [WebTransportDatagramDuplexStream](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream) (Chrome 97, Firefox 114, Safari 26.4)
+- BYOB reader support (Chrome 109, Firefox 160, Safari 26.4)
 - [WebTransportDatagramDuplexStream.incomingHighWaterMark](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/incomingHighWaterMark) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportDatagramDuplexStream.incomingMaxAge](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/incomingMaxAge) (Chrome 97, Firefox 114, Safari 26.4)
+- WebTransportDatagramDuplexStream.incomingMaxBufferedDatagrams (Chrome 151, Firefox 160, Safari 27.3)
 - [WebTransportDatagramDuplexStream.maxDatagramSize](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/maxDatagramSize) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportDatagramDuplexStream.outgoingHighWaterMark](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/outgoingHighWaterMark) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportDatagramDuplexStream.outgoingMaxAge](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/outgoingMaxAge) (Chrome 97, Firefox 114, Safari 26.4)
+- WebTransportDatagramDuplexStream.outgoingMaxBufferedDatagrams (Chrome 151, Firefox 160, Safari 27.3)
 - [WebTransportDatagramDuplexStream.readable](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/readable) (Chrome 97, Firefox 114, Safari 26.4)
 
 ### WebTransportError
@@ -705,6 +744,7 @@ _This document is automatically generated weekly._
 
 ### HTMLDialogElement
 
+- [HTMLDialogElement.closedBy](https://developer.mozilla.org/docs/Web/API/HTMLDialogElement/closedBy) (Chrome 134, Firefox 141, Safari 27.3)
 - [HTMLDialogElement.requestClose](https://developer.mozilla.org/docs/Web/API/HTMLDialogElement/requestClose) (Chrome 134, Firefox 139, Safari 18.4)
 
 ### ImageCapture
@@ -976,6 +1016,35 @@ _This document is automatically generated weekly._
 ### HTMLDetailsElement
 
 - [HTMLDetailsElement.name](https://developer.mozilla.org/docs/Web/API/HTMLDetailsElement/name) (Chrome 120, Firefox 130, Safari 17.2)
+
+### ImageDecoder
+
+- [ImageDecoder](https://developer.mozilla.org/docs/Web/API/ImageDecoder) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.close](https://developer.mozilla.org/docs/Web/API/ImageDecoder/close) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.complete](https://developer.mozilla.org/docs/Web/API/ImageDecoder/complete) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.completed](https://developer.mozilla.org/docs/Web/API/ImageDecoder/completed) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.decode](https://developer.mozilla.org/docs/Web/API/ImageDecoder/decode) (Chrome 94, Firefox 133, Safari 27.3)
+- [<code>ImageDecoder()</code> constructor](https://developer.mozilla.org/docs/Web/API/ImageDecoder/ImageDecoder) (Chrome 94, Firefox 133, Safari 27.3)
+- [<code>isTypeSupported()</code> static method](https://developer.mozilla.org/docs/Web/API/ImageDecoder/isTypeSupported_static) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.reset](https://developer.mozilla.org/docs/Web/API/ImageDecoder/reset) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.tracks](https://developer.mozilla.org/docs/Web/API/ImageDecoder/tracks) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.type](https://developer.mozilla.org/docs/Web/API/ImageDecoder/type) (Chrome 94, Firefox 133, Safari 27.3)
+
+### ImageTrack
+
+- [ImageTrack](https://developer.mozilla.org/docs/Web/API/ImageTrack) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrack.animated](https://developer.mozilla.org/docs/Web/API/ImageTrack/animated) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrack.frameCount](https://developer.mozilla.org/docs/Web/API/ImageTrack/frameCount) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrack.repetitionCount](https://developer.mozilla.org/docs/Web/API/ImageTrack/repetitionCount) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrack.selected](https://developer.mozilla.org/docs/Web/API/ImageTrack/selected) (Chrome 94, Firefox 133, Safari 27.3)
+
+### ImageTrackList
+
+- [ImageTrackList](https://developer.mozilla.org/docs/Web/API/ImageTrackList) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrackList.length](https://developer.mozilla.org/docs/Web/API/ImageTrackList/length) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrackList.ready](https://developer.mozilla.org/docs/Web/API/ImageTrackList/ready) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrackList.selectedIndex](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedIndex) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrackList.selectedTrack](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedTrack) (Chrome 94, Firefox 133, Safari 27.3)
 
 ### MediaSession
 
@@ -1278,6 +1347,10 @@ _This document is automatically generated weekly._
 - [FileSystemSyncAccessHandle.truncate](https://developer.mozilla.org/docs/Web/API/FileSystemSyncAccessHandle/truncate) (Chrome 102, Firefox 111, Safari 15.2)
 - Synchronous implementation of the <code>truncate()</code> method (Chrome 108, Firefox 111, Safari 16.4)
 - [FileSystemSyncAccessHandle.write](https://developer.mozilla.org/docs/Web/API/FileSystemSyncAccessHandle/write) (Chrome 102, Firefox 111, Safari 15.2)
+
+### FontFace
+
+- [FontFace.sizeAdjust](https://developer.mozilla.org/docs/Web/API/FontFace/sizeAdjust) (Chrome 92, Firefox 92, Safari 17)
 
 ### GamepadHapticActuator
 
@@ -1928,6 +2001,12 @@ _This document is automatically generated weekly._
 ### EXT_float_blend
 
 - [EXT_float_blend](https://developer.mozilla.org/docs/Web/API/EXT_float_blend) (Chrome 75, Firefox 67, Safari 14.1)
+
+### FontFace
+
+- [FontFace.ascentOverride](https://developer.mozilla.org/docs/Web/API/FontFace/ascentOverride) (Chrome 87, Firefox 89, Safari 27.3)
+- [FontFace.descentOverride](https://developer.mozilla.org/docs/Web/API/FontFace/descentOverride) (Chrome 87, Firefox 89, Safari 27.3)
+- [FontFace.lineGapOverride](https://developer.mozilla.org/docs/Web/API/FontFace/lineGapOverride) (Chrome 87, Firefox 89, Safari 27.3)
 
 ### FormDataEvent
 
@@ -3688,6 +3767,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total Web APIs tracked: 2352
+Total Web APIs tracked: 2401
 
-Last updated: 2026-11-08
+Last updated: 2026-11-15
