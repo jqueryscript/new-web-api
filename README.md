@@ -512,8 +512,8 @@ _This document is automatically generated weekly._
 ### WebTransport
 
 - [WebTransport](https://developer.mozilla.org/docs/Web/API/WebTransport) (Chrome 97, Firefox 114, Safari 26.4)
-- WebTransport.anticipatedConcurrentIncomingBidirectionalStreams (Chrome 158, Firefox 161, Safari 26.4)
-- WebTransport.anticipatedConcurrentIncomingUnidirectionalStreams (Chrome 158, Firefox 161, Safari 26.4)
+- [WebTransport.anticipatedConcurrentIncomingBidirectionalStreams](https://developer.mozilla.org/docs/Web/API/WebTransport/anticipatedConcurrentIncomingBidirectionalStreams) (Chrome 158, Firefox 161, Safari 26.4)
+- [WebTransport.anticipatedConcurrentIncomingUnidirectionalStreams](https://developer.mozilla.org/docs/Web/API/WebTransport/anticipatedConcurrentIncomingUnidirectionalStreams) (Chrome 158, Firefox 161, Safari 26.4)
 - BYOB reader support (Chrome 109, Firefox 114, Safari 26.4)
 - [WebTransport.close](https://developer.mozilla.org/docs/Web/API/WebTransport/close) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransport.closed](https://developer.mozilla.org/docs/Web/API/WebTransport/closed) (Chrome 97, Firefox 114, Safari 26.4)
@@ -527,7 +527,7 @@ _This document is automatically generated weekly._
 - [WebTransport.protocol](https://developer.mozilla.org/docs/Web/API/WebTransport/protocol) (Chrome 143, Firefox 155, Safari 26.4)
 - [WebTransport.ready](https://developer.mozilla.org/docs/Web/API/WebTransport/ready) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransport.reliability](https://developer.mozilla.org/docs/Web/API/WebTransport/reliability) (Chrome 157, Firefox 114, Safari 26.4)
-- WebTransport.responseHeaders (Chrome 157, Firefox 160, Safari 27.3)
+- [WebTransport.responseHeaders](https://developer.mozilla.org/docs/Web/API/WebTransport/responseHeaders) (Chrome 157, Firefox 160, Safari 27.3)
 - [<code>supportsReliableOnly</code> static property](https://developer.mozilla.org/docs/Web/API/WebTransport/supportsReliableOnly_static) (Chrome 157, Firefox 158, Safari 26.4)
 - [<code>WebTransport()</code> constructor](https://developer.mozilla.org/docs/Web/API/WebTransport/WebTransport) (Chrome 97, Firefox 114, Safari 26.4)
 - <code>options.protocols</code> parameter (Chrome 143, Firefox 155, Safari 26.4)
@@ -545,11 +545,11 @@ _This document is automatically generated weekly._
 - BYOB reader support (Chrome 109, Firefox 160, Safari 26.4)
 - [WebTransportDatagramDuplexStream.incomingHighWaterMark](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/incomingHighWaterMark) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportDatagramDuplexStream.incomingMaxAge](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/incomingMaxAge) (Chrome 97, Firefox 114, Safari 26.4)
-- WebTransportDatagramDuplexStream.incomingMaxBufferedDatagrams (Chrome 151, Firefox 160, Safari 27.3)
+- [WebTransportDatagramDuplexStream.incomingMaxBufferedDatagrams](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/incomingMaxBufferedDatagrams) (Chrome 151, Firefox 160, Safari 27.3)
 - [WebTransportDatagramDuplexStream.maxDatagramSize](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/maxDatagramSize) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportDatagramDuplexStream.outgoingHighWaterMark](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/outgoingHighWaterMark) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportDatagramDuplexStream.outgoingMaxAge](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/outgoingMaxAge) (Chrome 97, Firefox 114, Safari 26.4)
-- WebTransportDatagramDuplexStream.outgoingMaxBufferedDatagrams (Chrome 151, Firefox 160, Safari 27.3)
+- [WebTransportDatagramDuplexStream.outgoingMaxBufferedDatagrams](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/outgoingMaxBufferedDatagrams) (Chrome 151, Firefox 160, Safari 27.3)
 - [WebTransportDatagramDuplexStream.readable](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/readable) (Chrome 97, Firefox 114, Safari 26.4)
 
 ### WebTransportError
@@ -1007,6 +1007,10 @@ _This document is automatically generated weekly._
 - [<code>EncodedVideoChunk()</code> constructor](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/EncodedVideoChunk) (Chrome 94, Firefox 130, Safari 16.4)
 - [EncodedVideoChunk.timestamp](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/timestamp) (Chrome 94, Firefox 130, Safari 16.4)
 - [EncodedVideoChunk.type](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/type) (Chrome 94, Firefox 130, Safari 16.4)
+
+### EXT_depth_clamp
+
+- EXT_depth_clamp (Chrome 121, Firefox 130, Safari 17.4)
 
 ### fetch
 
@@ -3767,6 +3771,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total Web APIs tracked: 2401
+Total Web APIs tracked: 2402
 
-Last updated: 2026-11-15
+Last updated: 2026-11-22
