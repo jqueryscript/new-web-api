@@ -52,6 +52,98 @@ _This document is automatically generated weekly._
 
 - [CSSContainerRule.conditions](https://developer.mozilla.org/docs/Web/API/CSSContainerRule/conditions) (Chrome 150, Firefox 151, Safari 27.3)
 
+### CSSImageValue
+
+- [CSSImageValue](https://developer.mozilla.org/docs/Web/API/CSSImageValue) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSKeywordValue
+
+- [CSSKeywordValue](https://developer.mozilla.org/docs/Web/API/CSSKeywordValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSKeywordValue()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSKeywordValue/CSSKeywordValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSKeywordValue.value](https://developer.mozilla.org/docs/Web/API/CSSKeywordValue/value) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSMathClamp
+
+- [CSSMathClamp](https://developer.mozilla.org/docs/Web/API/CSSMathClamp) (Chrome 100, Firefox 161, Safari 16.4)
+- [<code>CSSMathClamp()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSMathClamp/CSSMathClamp) (Chrome 100, Firefox 161, Safari 16.4)
+- [CSSMathClamp.lower](https://developer.mozilla.org/docs/Web/API/CSSMathClamp/lower) (Chrome 100, Firefox 161, Safari 16.4)
+- [CSSMathClamp.upper](https://developer.mozilla.org/docs/Web/API/CSSMathClamp/upper) (Chrome 100, Firefox 161, Safari 16.4)
+- [CSSMathClamp.value](https://developer.mozilla.org/docs/Web/API/CSSMathClamp/value) (Chrome 100, Firefox 161, Safari 16.4)
+
+### CSSMathInvert
+
+- [CSSMathInvert](https://developer.mozilla.org/docs/Web/API/CSSMathInvert) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSMathInvert()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSMathInvert/CSSMathInvert) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSMathInvert.value](https://developer.mozilla.org/docs/Web/API/CSSMathInvert/value) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSMathMax
+
+- [CSSMathMax](https://developer.mozilla.org/docs/Web/API/CSSMathMax) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSMathMax.values](https://developer.mozilla.org/docs/Web/API/CSSMathMax/values) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSMathMin
+
+- [CSSMathMin](https://developer.mozilla.org/docs/Web/API/CSSMathMin) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSMathMin.values](https://developer.mozilla.org/docs/Web/API/CSSMathMin/values) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSMathNegate
+
+- [CSSMathNegate](https://developer.mozilla.org/docs/Web/API/CSSMathNegate) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSMathNegate()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSMathNegate/CSSMathNegate) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSMathNegate.value](https://developer.mozilla.org/docs/Web/API/CSSMathNegate/value) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSMathProduct
+
+- [CSSMathProduct](https://developer.mozilla.org/docs/Web/API/CSSMathProduct) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSMathProduct.values](https://developer.mozilla.org/docs/Web/API/CSSMathProduct/values) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSMathSum
+
+- [CSSMathSum](https://developer.mozilla.org/docs/Web/API/CSSMathSum) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSMathSum.values](https://developer.mozilla.org/docs/Web/API/CSSMathSum/values) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSMathValue
+
+- [CSSMathValue](https://developer.mozilla.org/docs/Web/API/CSSMathValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSMathValue.operator](https://developer.mozilla.org/docs/Web/API/CSSMathValue/operator) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSMatrixComponent
+
+- [CSSMatrixComponent](https://developer.mozilla.org/docs/Web/API/CSSMatrixComponent) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSMatrixComponent()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSMatrixComponent/CSSMatrixComponent) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSMatrixComponent.matrix](https://developer.mozilla.org/docs/Web/API/CSSMatrixComponent/matrix) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSNumericArray
+
+- [CSSNumericArray](https://developer.mozilla.org/docs/Web/API/CSSNumericArray) (Chrome 66, Firefox 161, Safari 16.4)
+- [Symbol.iterator] (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericArray.entries](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/entries) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericArray.forEach](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/forEach) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericArray.keys](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/keys) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericArray.length](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/length) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericArray.values](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/values) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSNumericValue
+
+- [CSSNumericValue](https://developer.mozilla.org/docs/Web/API/CSSNumericValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.add](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/add) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.div](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/div) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.equals](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/equals) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.max](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/max) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.min](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/min) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.mul](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/mul) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>parse()</code> static method](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/parse_static) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.sub](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/sub) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.to](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/to) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.toSum](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/toSum) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSNumericValue.type](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/type) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSPerspective
+
+- [CSSPerspective](https://developer.mozilla.org/docs/Web/API/CSSPerspective) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSPerspective()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSPerspective/CSSPerspective) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSPerspective.length](https://developer.mozilla.org/docs/Web/API/CSSPerspective/length) (Chrome 66, Firefox 161, Safari 16.4)
+
 ### CSSPositionTryDescriptors
 
 - [CSSPositionTryDescriptors](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors) (Chrome 125, Firefox 147, Safari 26)
@@ -130,6 +222,108 @@ _This document is automatically generated weekly._
 - [CSSPositionTryRule.name](https://developer.mozilla.org/docs/Web/API/CSSPositionTryRule/name) (Chrome 125, Firefox 147, Safari 26)
 - [CSSPositionTryRule.style](https://developer.mozilla.org/docs/Web/API/CSSPositionTryRule/style) (Chrome 125, Firefox 147, Safari 26)
 
+### CSSRotate
+
+- [CSSRotate](https://developer.mozilla.org/docs/Web/API/CSSRotate) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSRotate.angle](https://developer.mozilla.org/docs/Web/API/CSSRotate/angle) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSRotate()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSRotate/CSSRotate) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSRotate.x](https://developer.mozilla.org/docs/Web/API/CSSRotate/x) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSRotate.y](https://developer.mozilla.org/docs/Web/API/CSSRotate/y) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSRotate.z](https://developer.mozilla.org/docs/Web/API/CSSRotate/z) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSScale
+
+- [CSSScale](https://developer.mozilla.org/docs/Web/API/CSSScale) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSScale()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSScale/CSSScale) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSScale.x](https://developer.mozilla.org/docs/Web/API/CSSScale/x) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSScale.y](https://developer.mozilla.org/docs/Web/API/CSSScale/y) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSScale.z](https://developer.mozilla.org/docs/Web/API/CSSScale/z) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSSkew
+
+- [CSSSkew](https://developer.mozilla.org/docs/Web/API/CSSSkew) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSSkew.ax](https://developer.mozilla.org/docs/Web/API/CSSSkew/ax) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSSkew.ay](https://developer.mozilla.org/docs/Web/API/CSSSkew/ay) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSSkew()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSSkew/CSSSkew) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSSkewX
+
+- [CSSSkewX](https://developer.mozilla.org/docs/Web/API/CSSSkewX) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSSkewX.ax](https://developer.mozilla.org/docs/Web/API/CSSSkewX/ax) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSSkewX()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSSkewX/CSSSkewX) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSSkewY
+
+- [CSSSkewY](https://developer.mozilla.org/docs/Web/API/CSSSkewY) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSSkewY.ay](https://developer.mozilla.org/docs/Web/API/CSSSkewY/ay) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSSkewY()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSSkewY/CSSSkewY) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSStyleValue
+
+- [CSSStyleValue](https://developer.mozilla.org/docs/Web/API/CSSStyleValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>parse()</code> static method](https://developer.mozilla.org/docs/Web/API/CSSStyleValue/parse_static) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>parseAll()</code> static method](https://developer.mozilla.org/docs/Web/API/CSSStyleValue/parseAll_static) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSStyleValue.toString](https://developer.mozilla.org/docs/Web/API/CSSStyleValue/toString) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSTransformComponent
+
+- [CSSTransformComponent](https://developer.mozilla.org/docs/Web/API/CSSTransformComponent) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformComponent.is2D](https://developer.mozilla.org/docs/Web/API/CSSTransformComponent/is2D) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformComponent.toMatrix](https://developer.mozilla.org/docs/Web/API/CSSTransformComponent/toMatrix) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformComponent.toString](https://developer.mozilla.org/docs/Web/API/CSSTransformComponent/toString) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSTransformValue
+
+- [CSSTransformValue](https://developer.mozilla.org/docs/Web/API/CSSTransformValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [Symbol.iterator] (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSTransformValue()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/CSSTransformValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformValue.entries](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/entries) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformValue.forEach](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/forEach) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformValue.is2D](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/is2D) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformValue.keys](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/keys) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformValue.length](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/length) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformValue.toMatrix](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/toMatrix) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTransformValue.values](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/values) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSTranslate
+
+- [CSSTranslate](https://developer.mozilla.org/docs/Web/API/CSSTranslate) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSTranslate()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSTranslate/CSSTranslate) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTranslate.x](https://developer.mozilla.org/docs/Web/API/CSSTranslate/x) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTranslate.y](https://developer.mozilla.org/docs/Web/API/CSSTranslate/y) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSTranslate.z](https://developer.mozilla.org/docs/Web/API/CSSTranslate/z) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSUnitValue
+
+- [CSSUnitValue](https://developer.mozilla.org/docs/Web/API/CSSUnitValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSUnitValue()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSUnitValue/CSSUnitValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSUnitValue.unit](https://developer.mozilla.org/docs/Web/API/CSSUnitValue/unit) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSUnitValue.value](https://developer.mozilla.org/docs/Web/API/CSSUnitValue/value) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSUnparsedValue
+
+- [CSSUnparsedValue](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [Symbol.iterator] (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSUnparsedValue()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/CSSUnparsedValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSUnparsedValue.entries](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/entries) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSUnparsedValue.forEach](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/forEach) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSUnparsedValue.keys](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/keys) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSUnparsedValue.length](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/length) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSUnparsedValue.values](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/values) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSVariableReferenceValue
+
+- [CSSVariableReferenceValue](https://developer.mozilla.org/docs/Web/API/CSSVariableReferenceValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [<code>CSSVariableReferenceValue()</code> constructor](https://developer.mozilla.org/docs/Web/API/CSSVariableReferenceValue/CSSVariableReferenceValue) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSVariableReferenceValue.fallback](https://developer.mozilla.org/docs/Web/API/CSSVariableReferenceValue/fallback) (Chrome 66, Firefox 161, Safari 16.4)
+- [CSSVariableReferenceValue.variable](https://developer.mozilla.org/docs/Web/API/CSSVariableReferenceValue/variable) (Chrome 66, Firefox 161, Safari 16.4)
+
+### CSSViewTransitionRule
+
+- [CSSViewTransitionRule](https://developer.mozilla.org/docs/Web/API/CSSViewTransitionRule) (Chrome 126, Firefox 162, Safari 18.2)
+- [CSSViewTransitionRule.navigation](https://developer.mozilla.org/docs/Web/API/CSSViewTransitionRule/navigation) (Chrome 126, Firefox 162, Safari 18.2)
+- [CSSViewTransitionRule.types](https://developer.mozilla.org/docs/Web/API/CSSViewTransitionRule/types) (Chrome 126, Firefox 162, Safari 18.2)
+
 ### CustomElementRegistry
 
 - [<code>CustomElementRegistry()</code> constructor](https://developer.mozilla.org/docs/Web/API/CustomElementRegistry/CustomElementRegistry) (Chrome 146, Firefox 159, Safari 26)
@@ -153,6 +347,10 @@ _This document is automatically generated weekly._
 
 - [EXT_texture_norm16](https://developer.mozilla.org/docs/Web/API/EXT_texture_norm16) (Chrome 87, Firefox 159, Safari 16)
 
+### FontFace
+
+- FontFace.width (Chrome 154, Firefox 155, Safari 18.5)
+
 ### HighlightRegistry
 
 - [HighlightRegistry.highlightsFromPoint](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/highlightsFromPoint) (Chrome 140, Firefox 150, Safari 27.3)
@@ -171,6 +369,7 @@ _This document is automatically generated weekly._
 
 ### MathMLElement
 
+- [MathMLElement.attributeStyleMap](https://developer.mozilla.org/docs/Web/API/MathMLElement/attributeStyleMap) (Chrome 109, Firefox 161, Safari 16.4)
 - [MathMLElement.nonce](https://developer.mozilla.org/docs/Web/API/MathMLElement/nonce) (Chrome 109, Firefox 152, Safari 15.4)
 
 ### MediaCapabilities
@@ -262,6 +461,19 @@ _This document is automatically generated weekly._
 - [NavigationTransition.from](https://developer.mozilla.org/docs/Web/API/NavigationTransition/from) (Chrome 102, Firefox 147, Safari 26.2)
 - [NavigationTransition.navigationType](https://developer.mozilla.org/docs/Web/API/NavigationTransition/navigationType) (Chrome 102, Firefox 147, Safari 26.2)
 - [NavigationTransition.to](https://developer.mozilla.org/docs/Web/API/NavigationTransition/to) (Chrome 145, Firefox 161, Safari 27.3)
+
+### PageRevealEvent
+
+- [PageRevealEvent](https://developer.mozilla.org/docs/Web/API/PageRevealEvent) (Chrome 123, Firefox 162, Safari 18.2)
+- [<code>PageRevealEvent()</code> constructor](https://developer.mozilla.org/docs/Web/API/PageRevealEvent/PageRevealEvent) (Chrome 128, Firefox 162, Safari 18.2)
+- [PageRevealEvent.viewTransition](https://developer.mozilla.org/docs/Web/API/PageRevealEvent/viewTransition) (Chrome 126, Firefox 162, Safari 18.2)
+
+### PageSwapEvent
+
+- [PageSwapEvent](https://developer.mozilla.org/docs/Web/API/PageSwapEvent) (Chrome 124, Firefox 162, Safari 18.2)
+- [PageSwapEvent.activation](https://developer.mozilla.org/docs/Web/API/PageSwapEvent/activation) (Chrome 124, Firefox 162, Safari 18.2)
+- [<code>PageSwapEvent()</code> constructor](https://developer.mozilla.org/docs/Web/API/PageSwapEvent/PageSwapEvent) (Chrome 128, Firefox 162, Safari 18.2)
+- [PageSwapEvent.viewTransition](https://developer.mozilla.org/docs/Web/API/PageSwapEvent/viewTransition) (Chrome 126, Firefox 162, Safari 18.2)
 
 ### PerformanceResourceTiming
 
@@ -436,6 +648,27 @@ _This document is automatically generated weekly._
 - [SpeechRecognitionResultList.item](https://developer.mozilla.org/docs/Web/API/SpeechRecognitionResultList/item) (Chrome 33, Firefox 160, Safari 14.1)
 - [SpeechRecognitionResultList.length](https://developer.mozilla.org/docs/Web/API/SpeechRecognitionResultList/length) (Chrome 33, Firefox 160, Safari 14.1)
 
+### StylePropertyMap
+
+- [StylePropertyMap](https://developer.mozilla.org/docs/Web/API/StylePropertyMap) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMap.append](https://developer.mozilla.org/docs/Web/API/StylePropertyMap/append) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMap.clear](https://developer.mozilla.org/docs/Web/API/StylePropertyMap/clear) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMap.delete](https://developer.mozilla.org/docs/Web/API/StylePropertyMap/delete) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMap.set](https://developer.mozilla.org/docs/Web/API/StylePropertyMap/set) (Chrome 66, Firefox 161, Safari 16.4)
+
+### StylePropertyMapReadOnly
+
+- [StylePropertyMapReadOnly](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly) (Chrome 66, Firefox 161, Safari 16.4)
+- [Symbol.iterator] (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMapReadOnly.entries](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/entries) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMapReadOnly.forEach](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/forEach) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMapReadOnly.get](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/get) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMapReadOnly.getAll](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/getAll) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMapReadOnly.has](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/has) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMapReadOnly.keys](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/keys) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMapReadOnly.size](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/size) (Chrome 66, Firefox 161, Safari 16.4)
+- [StylePropertyMapReadOnly.values](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/values) (Chrome 66, Firefox 161, Safari 16.4)
+
 ### ToggleEvent
 
 - [ToggleEvent.source](https://developer.mozilla.org/docs/Web/API/ToggleEvent/source) (Chrome 140, Firefox 145, Safari 26.5)
@@ -517,11 +750,14 @@ _This document is automatically generated weekly._
 - BYOB reader support (Chrome 109, Firefox 114, Safari 26.4)
 - [WebTransport.close](https://developer.mozilla.org/docs/Web/API/WebTransport/close) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransport.closed](https://developer.mozilla.org/docs/Web/API/WebTransport/closed) (Chrome 97, Firefox 114, Safari 26.4)
+- [WebTransport.congestionControl](https://developer.mozilla.org/docs/Web/API/WebTransport/congestionControl) (Chrome 159, Firefox 114, Safari 26.4)
 - [WebTransport.createBidirectionalStream](https://developer.mozilla.org/docs/Web/API/WebTransport/createBidirectionalStream) (Chrome 97, Firefox 114, Safari 26.4)
+- [WebTransport.createSendGroup](https://developer.mozilla.org/docs/Web/API/WebTransport/createSendGroup) (Chrome 159, Firefox 155, Safari 26.4)
 - [WebTransport.createUnidirectionalStream](https://developer.mozilla.org/docs/Web/API/WebTransport/createUnidirectionalStream) (Chrome 97, Firefox 114, Safari 26.4)
 - BYOB reader support (Chrome 109, Firefox 114, Safari 26.4)
 - [WebTransport.datagrams](https://developer.mozilla.org/docs/Web/API/WebTransport/datagrams) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransport.draining](https://developer.mozilla.org/docs/Web/API/WebTransport/draining) (Chrome 158, Firefox 155, Safari 26.4)
+- [WebTransport.exportKeyingMaterial](https://developer.mozilla.org/docs/Web/API/WebTransport/exportKeyingMaterial) (Chrome 159, Firefox 155, Safari 27.3)
 - [WebTransport.incomingBidirectionalStreams](https://developer.mozilla.org/docs/Web/API/WebTransport/incomingBidirectionalStreams) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransport.incomingUnidirectionalStreams](https://developer.mozilla.org/docs/Web/API/WebTransport/incomingUnidirectionalStreams) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransport.protocol](https://developer.mozilla.org/docs/Web/API/WebTransport/protocol) (Chrome 143, Firefox 155, Safari 26.4)
@@ -543,6 +779,7 @@ _This document is automatically generated weekly._
 
 - [WebTransportDatagramDuplexStream](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream) (Chrome 97, Firefox 114, Safari 26.4)
 - BYOB reader support (Chrome 109, Firefox 160, Safari 26.4)
+- [WebTransportDatagramDuplexStream.createWritable](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/createWritable) (Chrome 159, Firefox 155, Safari 26.4)
 - [WebTransportDatagramDuplexStream.incomingHighWaterMark](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/incomingHighWaterMark) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportDatagramDuplexStream.incomingMaxAge](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/incomingMaxAge) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportDatagramDuplexStream.incomingMaxBufferedDatagrams](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/incomingMaxBufferedDatagrams) (Chrome 151, Firefox 160, Safari 27.3)
@@ -552,12 +789,33 @@ _This document is automatically generated weekly._
 - [WebTransportDatagramDuplexStream.outgoingMaxBufferedDatagrams](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/outgoingMaxBufferedDatagrams) (Chrome 151, Firefox 160, Safari 27.3)
 - [WebTransportDatagramDuplexStream.readable](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/readable) (Chrome 97, Firefox 114, Safari 26.4)
 
+### WebTransportDatagramsWritable
+
+- [WebTransportDatagramsWritable](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramsWritable) (Chrome 159, Firefox 155, Safari 26.4)
+- [WebTransportDatagramsWritable.sendGroup](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramsWritable/sendGroup) (Chrome 159, Firefox 155, Safari 26.4)
+- [WebTransportDatagramsWritable.sendOrder](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramsWritable/sendOrder) (Chrome 159, Firefox 155, Safari 26.4)
+
 ### WebTransportError
 
 - [WebTransportError](https://developer.mozilla.org/docs/Web/API/WebTransportError) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportError.source](https://developer.mozilla.org/docs/Web/API/WebTransportError/source) (Chrome 97, Firefox 114, Safari 26.4)
 - [WebTransportError.streamErrorCode](https://developer.mozilla.org/docs/Web/API/WebTransportError/streamErrorCode) (Chrome 97, Firefox 114, Safari 26.4)
 - [<code>WebTransportError()</code> constructor](https://developer.mozilla.org/docs/Web/API/WebTransportError/WebTransportError) (Chrome 97, Firefox 114, Safari 26.4)
+
+### WebTransportReceiveStream
+
+- [WebTransportReceiveStream](https://developer.mozilla.org/docs/Web/API/WebTransportReceiveStream) (Chrome 159, Firefox 114, Safari 26.4)
+
+### WebTransportSendGroup
+
+- [WebTransportSendGroup](https://developer.mozilla.org/docs/Web/API/WebTransportSendGroup) (Chrome 159, Firefox 155, Safari 26.4)
+
+### WebTransportSendStream
+
+- [WebTransportSendStream](https://developer.mozilla.org/docs/Web/API/WebTransportSendStream) (Chrome 159, Firefox 114, Safari 26.4)
+- [WebTransportSendStream.getWriter](https://developer.mozilla.org/docs/Web/API/WebTransportSendStream/getWriter) (Chrome 159, Firefox 114, Safari 26.4)
+- [WebTransportSendStream.sendGroup](https://developer.mozilla.org/docs/Web/API/WebTransportSendStream/sendGroup) (Chrome 159, Firefox 155, Safari 26.4)
+- [WebTransportSendStream.sendOrder](https://developer.mozilla.org/docs/Web/API/WebTransportSendStream/sendOrder) (Chrome 159, Firefox 121, Safari 26.4)
 
 ## 2025
 
@@ -1550,6 +1808,8 @@ _This document is automatically generated weekly._
 
 - [ShadowRoot.adoptedStyleSheets](https://developer.mozilla.org/docs/Web/API/ShadowRoot/adoptedStyleSheets) (Chrome 73, Firefox 101, Safari 16.4)
 - [ShadowRoot.slotAssignment](https://developer.mozilla.org/docs/Web/API/ShadowRoot/slotAssignment) (Chrome 86, Firefox 92, Safari 16.4)
+- ShadowRoot.slotAssignment.manual (Chrome 86, Firefox 92, Safari 16.4)
+- ShadowRoot.slotAssignment.named (Chrome 102, Firefox 92, Safari 16.4)
 
 ### StorageManager
 
@@ -3771,6 +4031,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total Web APIs tracked: 2402
+Total Web APIs tracked: 2554
 
-Last updated: 2026-11-22
+Last updated: 2026-11-29
