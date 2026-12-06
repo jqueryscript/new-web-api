@@ -1027,10 +1027,6 @@ _This document is automatically generated weekly._
 - [LargestContentfulPaint.toJSON](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/toJSON) (Chrome 77, Firefox 122, Safari 26.2)
 - [LargestContentfulPaint.url](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/url) (Chrome 77, Firefox 122, Safari 26.2)
 
-### MediaDevices
-
-- [<code>groupId</code> property in returned object](https://developer.mozilla.org/docs/Web/API/MediaTrackConstraints/groupId) (Chrome 53, Firefox 70, Safari 18.6)
-
 ### OffscreenCanvasRenderingContext2D
 
 - [OffscreenCanvasRenderingContext2D.letterSpacing](https://developer.mozilla.org/docs/Web/API/CanvasRenderingContext2D/letterSpacing) (Chrome 99, Firefox 115, Safari 18.4)
@@ -1146,7 +1142,11 @@ _This document is automatically generated weekly._
 ### RTCStatsReport
 
 - [<code>responsesReceived</code> in 'candidate-pair' stats](https://developer.mozilla.org/docs/Web/API/RTCIceCandidatePairStats/responsesReceived) (Chrome 58, Firefox 142, Safari 11)
+- [<code>freezeCount</code> in 'inbound-rtp' stats](https://developer.mozilla.org/docs/Web/API/RTCInboundRtpStreamStats/freezeCount) (Chrome 108, Firefox 142, Safari 17.4)
 - [<code>mid</code> in 'inbound-rtp' stats](https://developer.mozilla.org/docs/Web/API/RTCInboundRtpStreamStats/mid) (Chrome 105, Firefox 135, Safari 17)
+- [<code>pauseCount</code> in 'inbound-rtp' stats](https://developer.mozilla.org/docs/Web/API/RTCInboundRtpStreamStats/pauseCount) (Chrome 108, Firefox 142, Safari 17.4)
+- [<code>totalFreezesDuration</code> in 'inbound-rtp' stats](https://developer.mozilla.org/docs/Web/API/RTCInboundRtpStreamStats/totalFreezesDuration) (Chrome 108, Firefox 142, Safari 17.4)
+- [<code>totalPausesDuration</code> in 'inbound-rtp' stats](https://developer.mozilla.org/docs/Web/API/RTCInboundRtpStreamStats/totalPausesDuration) (Chrome 108, Firefox 142, Safari 17.4)
 
 ### RTCTransformEvent
 
@@ -2779,10 +2779,6 @@ _This document is automatically generated weekly._
 - [KeyframeEffect.setKeyframes](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/setKeyframes) (Chrome 84, Firefox 63, Safari 13.1)
 - [KeyframeEffect.target](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/target) (Chrome 75, Firefox 63, Safari 13.1)
 
-### MediaDevices
-
-- [<code>echoCancellation</code> property in returned object](https://developer.mozilla.org/docs/Web/API/MediaTrackConstraints/echoCancellation) (Chrome 53, Firefox 46, Safari 13.1)
-
 ### MediaMetadata
 
 - [MediaMetadata](https://developer.mozilla.org/docs/Web/API/MediaMetadata) (Chrome 57, Firefox 82, Safari 14)
@@ -3133,6 +3129,8 @@ _This document is automatically generated weekly._
 
 ### PerformanceObserver
 
+- PerformanceObserver.observe.options_parameter.buffered (Chrome 77, Firefox 68, Safari 13)
+- PerformanceObserver.observe.options_parameter.type (Chrome 74, Firefox 68, Safari 13)
 - [<code>supportedEntryTypes()</code> static method](https://developer.mozilla.org/docs/Web/API/PerformanceObserver/supportedEntryTypes_static) (Chrome 73, Firefox 68, Safari 13)
 
 ### PointerEvent
@@ -3240,12 +3238,12 @@ _This document is automatically generated weekly._
 
 ### StaticRange
 
-- [StaticRange](https://developer.mozilla.org/docs/Web/API/StaticRange) (Chrome 60, Firefox 69, Safari 10.1)
-- [StaticRange.collapsed](https://developer.mozilla.org/docs/Web/API/AbstractRange/collapsed) (Chrome 60, Firefox 69, Safari 10.1)
-- [StaticRange.endContainer](https://developer.mozilla.org/docs/Web/API/AbstractRange/endContainer) (Chrome 60, Firefox 69, Safari 10.1)
-- [StaticRange.endOffset](https://developer.mozilla.org/docs/Web/API/AbstractRange/endOffset) (Chrome 60, Firefox 69, Safari 10.1)
-- [StaticRange.startContainer](https://developer.mozilla.org/docs/Web/API/AbstractRange/startContainer) (Chrome 60, Firefox 69, Safari 10.1)
-- [StaticRange.startOffset](https://developer.mozilla.org/docs/Web/API/AbstractRange/startOffset) (Chrome 60, Firefox 69, Safari 10.1)
+- [StaticRange](https://developer.mozilla.org/docs/Web/API/StaticRange) (Chrome 60, Firefox 71, Safari 10.1)
+- [StaticRange.collapsed](https://developer.mozilla.org/docs/Web/API/AbstractRange/collapsed) (Chrome 60, Firefox 71, Safari 10.1)
+- [StaticRange.endContainer](https://developer.mozilla.org/docs/Web/API/AbstractRange/endContainer) (Chrome 60, Firefox 71, Safari 10.1)
+- [StaticRange.endOffset](https://developer.mozilla.org/docs/Web/API/AbstractRange/endOffset) (Chrome 60, Firefox 71, Safari 10.1)
+- [StaticRange.startContainer](https://developer.mozilla.org/docs/Web/API/AbstractRange/startContainer) (Chrome 60, Firefox 71, Safari 10.1)
+- [StaticRange.startOffset](https://developer.mozilla.org/docs/Web/API/AbstractRange/startOffset) (Chrome 60, Firefox 71, Safari 10.1)
 
 ## 2018
 
@@ -3778,6 +3776,7 @@ _This document is automatically generated weekly._
 - [PerformanceObserver](https://developer.mozilla.org/docs/Web/API/PerformanceObserver) (Chrome 52, Firefox 57, Safari 11)
 - [PerformanceObserver.disconnect](https://developer.mozilla.org/docs/Web/API/PerformanceObserver/disconnect) (Chrome 52, Firefox 57, Safari 11)
 - [PerformanceObserver.observe](https://developer.mozilla.org/docs/Web/API/PerformanceObserver/observe) (Chrome 52, Firefox 57, Safari 11)
+- <code>options</code> parameter (Chrome 52, Firefox 57, Safari 11)
 - [<code>PerformanceObserver()</code> constructor](https://developer.mozilla.org/docs/Web/API/PerformanceObserver/PerformanceObserver) (Chrome 52, Firefox 57, Safari 11)
 - Available in workers (Chrome 62, Firefox 57, Safari 11)
 
@@ -4031,6 +4030,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total Web APIs tracked: 2554
+Total Web APIs tracked: 2559
 
-Last updated: 2026-11-29
+Last updated: 2026-12-06
