@@ -541,6 +541,7 @@ _This document is automatically generated weekly._
 - <code>options</code> parameter (Chrome 69, Firefox 149, Safari 16.4)
 - <code>types</code> property (Chrome 69, Firefox 149, Safari 16.4)
 - [<code>csp-violation</code> report type](https://developer.mozilla.org/docs/Web/API/CSPViolationReport) (Chrome 74, Firefox 149, Safari 18.4)
+- [<code>integrity-violation</code> report type](https://developer.mozilla.org/docs/Web/API/IntegrityViolationReport) (Chrome 138, Firefox 149, Safari 26)
 - [ReportingObserver.takeRecords](https://developer.mozilla.org/docs/Web/API/ReportingObserver/takeRecords) (Chrome 69, Firefox 149, Safari 16.4)
 
 ### RTCDtlsTransport
@@ -4030,6 +4031,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total Web APIs tracked: 2559
+Total Web APIs tracked: 2560
 
-Last updated: 2026-12-06
+Last updated: 2026-12-13
