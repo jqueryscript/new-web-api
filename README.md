@@ -347,13 +347,24 @@ _This document is automatically generated weekly._
 
 - [EXT_texture_norm16](https://developer.mozilla.org/docs/Web/API/EXT_texture_norm16) (Chrome 87, Firefox 159, Safari 16)
 
+### fetch
+
+- <code>ReadableStream</code> body (Chrome 105, Firefox 162, Safari 27.3)
+
 ### FontFace
 
+- [FontFace.ascentOverride](https://developer.mozilla.org/docs/Web/API/FontFace/ascentOverride) (Chrome 87, Firefox 89, Safari 27.3)
+- [FontFace.descentOverride](https://developer.mozilla.org/docs/Web/API/FontFace/descentOverride) (Chrome 87, Firefox 89, Safari 27.3)
+- [FontFace.lineGapOverride](https://developer.mozilla.org/docs/Web/API/FontFace/lineGapOverride) (Chrome 87, Firefox 89, Safari 27.3)
 - FontFace.width (Chrome 154, Firefox 155, Safari 18.5)
 
 ### HighlightRegistry
 
 - [HighlightRegistry.highlightsFromPoint](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/highlightsFromPoint) (Chrome 140, Firefox 150, Safari 27.3)
+
+### HTMLDialogElement
+
+- [HTMLDialogElement.closedBy](https://developer.mozilla.org/docs/Web/API/HTMLDialogElement/closedBy) (Chrome 134, Firefox 141, Safari 27.3)
 
 ### IDBRecord
 
@@ -361,6 +372,35 @@ _This document is automatically generated weekly._
 - IDBRecord.key (Chrome 141, Firefox 153, Safari 27.3)
 - IDBRecord.primaryKey (Chrome 141, Firefox 153, Safari 27.3)
 - IDBRecord.value (Chrome 141, Firefox 153, Safari 27.3)
+
+### ImageDecoder
+
+- [ImageDecoder](https://developer.mozilla.org/docs/Web/API/ImageDecoder) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.close](https://developer.mozilla.org/docs/Web/API/ImageDecoder/close) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.complete](https://developer.mozilla.org/docs/Web/API/ImageDecoder/complete) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.completed](https://developer.mozilla.org/docs/Web/API/ImageDecoder/completed) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.decode](https://developer.mozilla.org/docs/Web/API/ImageDecoder/decode) (Chrome 94, Firefox 133, Safari 27.3)
+- [<code>ImageDecoder()</code> constructor](https://developer.mozilla.org/docs/Web/API/ImageDecoder/ImageDecoder) (Chrome 94, Firefox 133, Safari 27.3)
+- [<code>isTypeSupported()</code> static method](https://developer.mozilla.org/docs/Web/API/ImageDecoder/isTypeSupported_static) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.reset](https://developer.mozilla.org/docs/Web/API/ImageDecoder/reset) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.tracks](https://developer.mozilla.org/docs/Web/API/ImageDecoder/tracks) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageDecoder.type](https://developer.mozilla.org/docs/Web/API/ImageDecoder/type) (Chrome 94, Firefox 133, Safari 27.3)
+
+### ImageTrack
+
+- [ImageTrack](https://developer.mozilla.org/docs/Web/API/ImageTrack) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrack.animated](https://developer.mozilla.org/docs/Web/API/ImageTrack/animated) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrack.frameCount](https://developer.mozilla.org/docs/Web/API/ImageTrack/frameCount) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrack.repetitionCount](https://developer.mozilla.org/docs/Web/API/ImageTrack/repetitionCount) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrack.selected](https://developer.mozilla.org/docs/Web/API/ImageTrack/selected) (Chrome 94, Firefox 133, Safari 27.3)
+
+### ImageTrackList
+
+- [ImageTrackList](https://developer.mozilla.org/docs/Web/API/ImageTrackList) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrackList.length](https://developer.mozilla.org/docs/Web/API/ImageTrackList/length) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrackList.ready](https://developer.mozilla.org/docs/Web/API/ImageTrackList/ready) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrackList.selectedIndex](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedIndex) (Chrome 94, Firefox 133, Safari 27.3)
+- [ImageTrackList.selectedTrack](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedTrack) (Chrome 94, Firefox 133, Safari 27.3)
 
 ### LargestContentfulPaint
 
@@ -1003,7 +1043,6 @@ _This document is automatically generated weekly._
 
 ### HTMLDialogElement
 
-- [HTMLDialogElement.closedBy](https://developer.mozilla.org/docs/Web/API/HTMLDialogElement/closedBy) (Chrome 134, Firefox 141, Safari 27.3)
 - [HTMLDialogElement.requestClose](https://developer.mozilla.org/docs/Web/API/HTMLDialogElement/requestClose) (Chrome 134, Firefox 139, Safari 18.4)
 
 ### ImageCapture
@@ -1279,35 +1318,6 @@ _This document is automatically generated weekly._
 ### HTMLDetailsElement
 
 - [HTMLDetailsElement.name](https://developer.mozilla.org/docs/Web/API/HTMLDetailsElement/name) (Chrome 120, Firefox 130, Safari 17.2)
-
-### ImageDecoder
-
-- [ImageDecoder](https://developer.mozilla.org/docs/Web/API/ImageDecoder) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageDecoder.close](https://developer.mozilla.org/docs/Web/API/ImageDecoder/close) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageDecoder.complete](https://developer.mozilla.org/docs/Web/API/ImageDecoder/complete) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageDecoder.completed](https://developer.mozilla.org/docs/Web/API/ImageDecoder/completed) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageDecoder.decode](https://developer.mozilla.org/docs/Web/API/ImageDecoder/decode) (Chrome 94, Firefox 133, Safari 27.3)
-- [<code>ImageDecoder()</code> constructor](https://developer.mozilla.org/docs/Web/API/ImageDecoder/ImageDecoder) (Chrome 94, Firefox 133, Safari 27.3)
-- [<code>isTypeSupported()</code> static method](https://developer.mozilla.org/docs/Web/API/ImageDecoder/isTypeSupported_static) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageDecoder.reset](https://developer.mozilla.org/docs/Web/API/ImageDecoder/reset) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageDecoder.tracks](https://developer.mozilla.org/docs/Web/API/ImageDecoder/tracks) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageDecoder.type](https://developer.mozilla.org/docs/Web/API/ImageDecoder/type) (Chrome 94, Firefox 133, Safari 27.3)
-
-### ImageTrack
-
-- [ImageTrack](https://developer.mozilla.org/docs/Web/API/ImageTrack) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageTrack.animated](https://developer.mozilla.org/docs/Web/API/ImageTrack/animated) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageTrack.frameCount](https://developer.mozilla.org/docs/Web/API/ImageTrack/frameCount) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageTrack.repetitionCount](https://developer.mozilla.org/docs/Web/API/ImageTrack/repetitionCount) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageTrack.selected](https://developer.mozilla.org/docs/Web/API/ImageTrack/selected) (Chrome 94, Firefox 133, Safari 27.3)
-
-### ImageTrackList
-
-- [ImageTrackList](https://developer.mozilla.org/docs/Web/API/ImageTrackList) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageTrackList.length](https://developer.mozilla.org/docs/Web/API/ImageTrackList/length) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageTrackList.ready](https://developer.mozilla.org/docs/Web/API/ImageTrackList/ready) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageTrackList.selectedIndex](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedIndex) (Chrome 94, Firefox 133, Safari 27.3)
-- [ImageTrackList.selectedTrack](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedTrack) (Chrome 94, Firefox 133, Safari 27.3)
 
 ### MediaSession
 
@@ -2266,12 +2276,6 @@ _This document is automatically generated weekly._
 ### EXT_float_blend
 
 - [EXT_float_blend](https://developer.mozilla.org/docs/Web/API/EXT_float_blend) (Chrome 75, Firefox 67, Safari 14.1)
-
-### FontFace
-
-- [FontFace.ascentOverride](https://developer.mozilla.org/docs/Web/API/FontFace/ascentOverride) (Chrome 87, Firefox 89, Safari 27.3)
-- [FontFace.descentOverride](https://developer.mozilla.org/docs/Web/API/FontFace/descentOverride) (Chrome 87, Firefox 89, Safari 27.3)
-- [FontFace.lineGapOverride](https://developer.mozilla.org/docs/Web/API/FontFace/lineGapOverride) (Chrome 87, Firefox 89, Safari 27.3)
 
 ### FormDataEvent
 
@@ -4031,6 +4035,6 @@ _This document is automatically generated weekly._
 
 ## Summary
 
-Total Web APIs tracked: 2560
+Total Web APIs tracked: 2561
 
-Last updated: 2026-12-13
+Last updated: 2026-12-20
